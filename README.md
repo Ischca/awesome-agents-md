@@ -15,6 +15,7 @@
 - [OpenAI Codex – Official AGENTS.md](https://github.com/openai/codex/blob/main/AGENTS.md) – Root‑level file showing tests, environment and safety rules.
 
 ## Community Examples
+- [Five-Nines AI Guardrails](https://github.com/WHDudley/five-nines-ai-guardrails) - Carrier-grade AGENTS.md ruleset for code reliability.
 - [Improving our Java SDK with Codex – Temporal Blog](https://temporal.io/blog/improving-java-sdk-codex-openai) – Explains the addition of AGENTS.md in a real production SDK.
 - [Temporal Java SDK – AGENTS.md](https://github.com/temporalio/sdk-java/blob/main/AGENTS.md) – Production‑grade build/test instructions for a Java library.
 
