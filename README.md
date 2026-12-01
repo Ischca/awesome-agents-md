@@ -37,6 +37,7 @@
 ## Tools
 - [awesome‑lint](https://github.com/sindresorhus/awesome-lint) – Linter that enforces Awesome List style.
 - [lychee](https://github.com/lycheeverse/lychee) – Fast, configurable link checker.
+- [AgentLock Harness](https://github.com/yjfkpyu/AgentLock-Harness) – Zero-dependency Node.js CLI & offline local Web Console (`alh ui`) that enforces `AGENTS.md` entry budgets, compiles one rule source to 6 hosts (Claude Code, Codex, Gemini, Cursor, Copilot) with zero timestamps, and guards against doc-code drift at 0 LLM tokens.
 
 ## License
 This work is released under **CC0‑1.0**. See [LICENSE](LICENSE).
