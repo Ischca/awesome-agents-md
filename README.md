@@ -37,6 +37,7 @@
 ## Tools
 - [awesome‑lint](https://github.com/sindresorhus/awesome-lint) – Linter that enforces Awesome List style.
 - [lychee](https://github.com/lycheeverse/lychee) – Fast, configurable link checker.
+- [Smart Assistant Organizer](https://github.com/khdrgdo/smart-assistant-organizer) – Zero-dependency CLI and AGENTS.md protocol that keep an assistant's project memory in plain Markdown files, with staleness checks and a static HTML status dashboard (English and Arabic).
 
 ## License
 This work is released under **CC0‑1.0**. See [LICENSE](LICENSE).
