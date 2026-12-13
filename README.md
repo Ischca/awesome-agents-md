@@ -36,6 +36,7 @@
 
 ## Tools
 - [awesome‑lint](https://github.com/sindresorhus/awesome-lint) – Linter that enforces Awesome List style.
+- - [ctxbill](https://github.com/Sevens1733/ctxbill) – Audits AGENTS.md token tax and hidden instructions.
 - [lychee](https://github.com/lycheeverse/lychee) – Fast, configurable link checker.
 
 ## License
