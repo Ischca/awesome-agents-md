@@ -15,6 +15,7 @@
 - [OpenAI Codex – Official AGENTS.md](https://github.com/openai/codex/blob/main/AGENTS.md) – Root‑level file showing tests, environment and safety rules.
 
 ## Community Examples
+- [AI Cowork Starter](https://github.com/quentintou/ai-cowork-starter) – Bilingual EN/FR productivity folder with 8 AI missions.
 - [Improving our Java SDK with Codex – Temporal Blog](https://temporal.io/blog/improving-java-sdk-codex-openai) – Explains the addition of AGENTS.md in a real production SDK.
 - [Temporal Java SDK – AGENTS.md](https://github.com/temporalio/sdk-java/blob/main/AGENTS.md) – Production‑grade build/test instructions for a Java library.
 
@@ -29,6 +30,7 @@
 ## Guides & Articles
 - [A Quick Look at ChatGPT Codex – Apidog Blog](https://apidog.com/blog/openai-launches-chatgpt-codex-an-ai-coding-agent) – Visual overview with a five-point minimal template.
 - [ChatGPT Codex: The Missing Manual – Latent Space](https://www.latent.space/p/codex) – Detailed format guidance in 'Groom your Agents.md'.
+- [CLAUDE.md and AGENTS.md business template – AI Cowork Kit](https://aicoworkit.com/en/guides/claude-md-agents-md-template) – Five-section AGENTS.md template for non-coding work.
 - [Create an AGENTS.md file in your repo – Medium (Joe Njenga)](https://medium.com/@joe.njenga/openai-new-codex-agent-the-fully-agentic-coding-best-coding-agent-8fae9810a888) – Shares a sub-30 line minimal template with examples.
 - [OpenAI Codex: A Guide With 3 Practical Examples – DataCamp](https://www.datacamp.com/tutorial/openai-codex) – Step-by-step tutorial including three AGENTS.md samples.
 - [The killer feature of OpenAI Codex is parallelism – Medium (Morgan Linton)](https://medium.com/@morganlinton/the-killer-feature-of-openai-codex-is-parallelism-3918886db5cc) – Highlights AGENTS.md as key to Codex success.
