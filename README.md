@@ -35,7 +35,7 @@
 - [Writing effective AGENTS.md files](https://blog.example.com/agents-md) – Practical tips to accelerate agent onboarding.
 
 ## Tools
-- [agent-preflight](https://github.com/kestrelq6nb/agent-preflight) – Fail-loud preflight checks for coding-agent file tasks.
+- [agent-preflight](https://github.com/kestrelq6nb/agent-preflight) - Fail-loud preflight checks for coding-agent file tasks.
 - [awesome‑lint](https://github.com/sindresorhus/awesome-lint) – Linter that enforces Awesome List style.
 - [lychee](https://github.com/lycheeverse/lychee) – Fast, configurable link checker.
 
