@@ -36,6 +36,7 @@
 
 ## Tools
 - [awesome‑lint](https://github.com/sindresorhus/awesome-lint) – Linter that enforces Awesome List style.
+- [kill-claude](https://github.com/thoughtpunch/kill-claude) – CLI/TUI to migrate CLAUDE.md and .claude/ to AGENTS.md.
 - [lychee](https://github.com/lycheeverse/lychee) – Fast, configurable link checker.
 
 ## License
