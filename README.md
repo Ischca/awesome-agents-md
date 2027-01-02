@@ -37,6 +37,7 @@
 ## Tools
 - [awesome‑lint](https://github.com/sindresorhus/awesome-lint) – Linter that enforces Awesome List style.
 - [lychee](https://github.com/lycheeverse/lychee) – Fast, configurable link checker.
+- [Artificial Persona Local](https://github.com/Artificial-Persona/artificial-persona-local) – Open-source (MIT) local-first MCP server for sharing `AGENTS.md` instructions, `SKILL.md` skills, files, and private notes across Claude Code, Cursor, VS Code, and Codex.
 
 ## License
 This work is released under **CC0‑1.0**. See [LICENSE](LICENSE).
